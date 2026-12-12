@@ -39,6 +39,13 @@ def create_app():
         if origin.strip()
     ]
     allow_all = "*" in cors_origins
+    if not allow_all:
+        for known_origin in (
+            "http://localhost:5173",
+            "https://shopping-assistant-frontend-cfxs.onrender.com",
+        ):
+            if known_origin not in cors_origins:
+                cors_origins.append(known_origin)
     CORS(
         app,
         resources={
