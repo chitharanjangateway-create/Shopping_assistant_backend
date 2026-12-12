@@ -1,0 +1,163 @@
+product_id,product_name,review_text,rating,sentiment_label
+P001,Sony WH-1000XM5 Wireless Headphones,"Outstanding noise cancellation and crystal clear audio quality. Worth every penny!",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Super comfortable ear cushions even during an eight hour flight. Battery life is phenomenal.",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Multipoint Bluetooth switching works seamlessly between my laptop and phone.",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Best wireless headphones I have owned. Rich bass and crisp vocals.",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Very lightweight and sleek design, call quality is remarkably clear in noisy cafes.",4,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Impressive ANC performance, blocks out traffic and airplane hum effortlessly.",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Love the quick charge feature and the sturdy carrying case included in the box.",5,Positive
+P001,Sony WH-1000XM5 Wireless Headphones,"Sound quality is decent, though the headband feels slightly tight after a few hours.",3,Neutral
+P001,Sony WH-1000XM5 Wireless Headphones,"Good headphones overall, nothing extraordinary compared to the previous generation.",3,Neutral
+P001,Sony WH-1000XM5 Wireless Headphones,"Average microphone performance outdoors when it is windy, rest is acceptable.",3,Neutral
+P001,Sony WH-1000XM5 Wireless Headphones,"They are okay for office calls, but I expected deeper bass at this price point.",3,Neutral
+P001,Sony WH-1000XM5 Wireless Headphones,"Touch controls are finicky in cold weather and the plastic creaks loudly.",2,Negative
+P001,Sony WH-1000XM5 Wireless Headphones,"Terrible durability, the hinge snapped after just two months of gentle use.",1,Negative
+P001,Sony WH-1000XM5 Wireless Headphones,"Constant Bluetooth dropouts and uncomfortable clamping force. Very disappointed.",1,Negative
+P001,Sony WH-1000XM5 Wireless Headphones,"Not worth the premium price tag. Microphone picks up every background noise.",2,Negative
+P002,JBL Flip 6 Portable Speaker,"Amazing punchy bass for such a compact speaker! Took it to the beach and it survived splashes.",5,Positive
+P002,JBL Flip 6 Portable Speaker,"Loud, clear sound without distortion even at high volume. Highly recommended.",5,Positive
+P002,JBL Flip 6 Portable Speaker,"Battery lasts all weekend and USB-C charging is super convenient.",5,Positive
+P002,JBL Flip 6 Portable Speaker,"Great portable speaker for camping and backyard gatherings, very sturdy build.",4,Positive
+P002,JBL Flip 6 Portable Speaker,"Love the PartyBoost feature to pair two speakers together in stereo.",5,Positive
+P002,JBL Flip 6 Portable Speaker,"Clean mids and highs, easily fills a medium living room with music.",4,Positive
+P002,JBL Flip 6 Portable Speaker,"Sound is fine for podcasts, though battery drains faster at maximum volume.",3,Neutral
+P002,JBL Flip 6 Portable Speaker,"Decent little speaker, nothing fancy and lacks an auxiliary input port.",3,Neutral
+P002,JBL Flip 6 Portable Speaker,"Works as expected for casual listening, average treble clarity.",3,Neutral
+P002,JBL Flip 6 Portable Speaker,"Acceptable build quality, wish it included a built-in microphone for calls.",3,Neutral
+P002,JBL Flip 6 Portable Speaker,"Speaker stopped charging after three weeks. Complete waste of money.",1,Negative
+P002,JBL Flip 6 Portable Speaker,"Audio sounds muffled and distorted whenever bass kicks in. Returning it.",2,Negative
+P002,JBL Flip 6 Portable Speaker,"Battery barely lasts three hours and Bluetooth connection keeps stuttering.",1,Negative
+P002,JBL Flip 6 Portable Speaker,"Poor customer support and defective charging port straight out of the box.",1,Negative
+P003,Samsung Galaxy S24 Ultra 5G,"Incredible 200MP camera and gorgeous anti-reflective AMOLED screen!",5,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"Blazing fast performance, smooth 120Hz scrolling, and all-day battery endurance.",5,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"The built-in S Pen makes note taking and photo editing effortless.",5,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"Titanium frame feels ultra premium and photos in low light look sharp and vibrant.",5,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"Fantastic flagship smartphone, zero lag even while gaming or editing 4K video.",5,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"Screen brightness outdoors in direct sunlight is unmatched.",4,Positive
+P003,Samsung Galaxy S24 Ultra 5G,"Good phone with strong camera zoom, though it is quite bulky for one-handed use.",3,Neutral
+P003,Samsung Galaxy S24 Ultra 5G,"Solid hardware and display, but charging speed feels average compared to rivals.",3,Neutral
+P003,Samsung Galaxy S24 Ultra 5G,"Works well enough, mostly an incremental upgrade over last year's model.",3,Neutral
+P003,Samsung Galaxy S24 Ultra 5G,"Battery and screen are okay, nothing groundbreaking for the steep price.",3,Neutral
+P003,Samsung Galaxy S24 Ultra 5G,"Phone overheats badly during video calls and battery drains rapidly.",1,Negative
+P003,Samsung Galaxy S24 Ultra 5G,"Disappointing shutter lag on moving subjects and bloated preinstalled apps.",2,Negative
+P003,Samsung Galaxy S24 Ultra 5G,"Fingerprint sensor rarely recognizes my thumb and corners dig into my palm.",2,Negative
+P003,Samsung Galaxy S24 Ultra 5G,"Defective screen graininess right out of the box, unacceptable for a flagship.",1,Negative
+P004,Google Pixel 9 Pro,"Clean Android experience and the best point-and-shoot smartphone camera available.",5,Positive
+P004,Google Pixel 9 Pro,"Compact flagship size feels wonderful in hand and photos have true-to-life colors.",5,Positive
+P004,Google Pixel 9 Pro,"Software updates are timely and call screening blocks spam calls effectively.",5,Positive
+P004,Google Pixel 9 Pro,"Bright OLED display and smooth daily performance, very happy with this upgrade.",4,Positive
+P004,Google Pixel 9 Pro,"Portrait mode and night sight photos consistently blow me away.",5,Positive
+P004,Google Pixel 9 Pro,"Sleek design and reliable battery life from morning until bedtime.",4,Positive
+P004,Google Pixel 9 Pro,"Nice camera, though gaming performance and charging speed are just average.",3,Neutral
+P004,Google Pixel 9 Pro,"Decent everyday phone, storage fills up quickly without an SD card slot.",3,Neutral
+P004,Google Pixel 9 Pro,"Reasonable display and ergonomics, nothing extraordinary about the speakers.",3,Neutral
+P004,Google Pixel 9 Pro,"Meets basic expectations, fingerprint unlock works most of the time.",3,Neutral
+P004,Google Pixel 9 Pro,"Modem signal drops constantly and the phone runs uncomfortably hot.",1,Negative
+P004,Google Pixel 9 Pro,"Slow charging and poor battery backup when using 5G outdoors.",2,Negative
+P004,Google Pixel 9 Pro,"Screen froze twice during the first week and customer service was unhelpful.",1,Negative
+P004,Google Pixel 9 Pro,"Overpriced for the base storage and underwhelming video stabilization.",2,Negative
+P005,Apple MacBook Air 13 M3,"Lightning fast, completely silent without fans, and the battery lasts two full workdays!",5,Positive
+P005,Apple MacBook Air 13 M3,"Lightweight aluminum body and sharp Liquid Retina display. Best ultrabook I have used.",5,Positive
+P005,Apple MacBook Air 13 M3,"Compiles code effortlessly and wakes instantly when opening the lid.",5,Positive
+P005,Apple MacBook Air 13 M3,"Great keyboard, huge responsive trackpad, and excellent webcam for remote meetings.",5,Positive
+P005,Apple MacBook Air 13 M3,"Effortlessly handles multitasking, photo editing, and dozens of browser tabs.",5,Positive
+P005,Apple MacBook Air 13 M3,"Super portable and reliable laptop for university and travel.",4,Positive
+P005,Apple MacBook Air 13 M3,"Good everyday laptop, though limited ports mean carrying a USB-C dongle.",3,Neutral
+P005,Apple MacBook Air 13 M3,"Performance is fine, wish the base model included more storage and higher refresh rate.",3,Neutral
+P005,Apple MacBook Air 13 M3,"Solid build quality, pretty standard screen compared to OLED competitors.",3,Neutral
+P005,Apple MacBook Air 13 M3,"Works fine for documents and browsing, nothing surprising.",3,Neutral
+P005,Apple MacBook Air 13 M3,"Thermal throttling during heavy rendering and very expensive storage upgrades.",2,Negative
+P005,Apple MacBook Air 13 M3,"Display cracked easily and repair cost was outrageous. Bad experience.",1,Negative
+P005,Apple MacBook Air 13 M3,"Not suitable for heavy 3D graphics and lacks HDMI and USB-A ports.",2,Negative
+P005,Apple MacBook Air 13 M3,"Trackpad stopped clicking properly within a month. Very frustrating.",1,Negative
+P006,Dell XPS 13 OLED,"Stunning 3K OLED display with vibrant colors and razor-thin bezels!",5,Positive
+P006,Dell XPS 13 OLED,"Compact CNC aluminum chassis feels rock solid and super easy to carry.",5,Positive
+P006,Dell XPS 13 OLED,"Fast NVMe SSD and smooth multitasking for data analysis and presentations.",4,Positive
+P006,Dell XPS 13 OLED,"Gorgeous screen for watching movies and editing photos on the go.",5,Positive
+P006,Dell XPS 13 OLED,"Premium build and crisp audio speakers for such a slim ultrabook.",4,Positive
+P006,Dell XPS 13 OLED,"Display looks great, though battery life is moderate due to the high-res OLED panel.",3,Neutral
+P006,Dell XPS 13 OLED,"Nice compact laptop, takes time getting used to the capacitive function row.",3,Neutral
+P006,Dell XPS 13 OLED,"Good aesthetics and build, fan noise is noticeable under moderate load.",3,Neutral
+P006,Dell XPS 13 OLED,"Average webcam quality and only two Thunderbolt ports available.",3,Neutral
+P006,Dell XPS 13 OLED,"Touchpad without physical borders is annoying and palm rejection fails often.",2,Negative
+P006,Dell XPS 13 OLED,"Gets uncomfortably hot on the lap and battery barely lasts four hours.",1,Negative
+P006,Dell XPS 13 OLED,"Frequent Wi-Fi disconnects and loud coil whine. Definitely do not recommend.",1,Negative
+P006,Dell XPS 13 OLED,"Keyboard feels cramped and arrived with a dead pixel on the screen.",1,Negative
+P007,Garmin Venu 3 Smartwatch,"Accurate GPS tracking, brilliant AMOLED screen, and almost two weeks of battery life!",5,Positive
+P007,Garmin Venu 3 Smartwatch,"Love the sleep coaching and body battery insights, super helpful for marathon training.",5,Positive
+P007,Garmin Venu 3 Smartwatch,"Comfortable lightweight strap and seamless sync with Android and iOS.",5,Positive
+P007,Garmin Venu 3 Smartwatch,"Heart rate accuracy during workouts is spot-on and screen is easy to read outdoors.",5,Positive
+P007,Garmin Venu 3 Smartwatch,"Best fitness smartwatch I have owned, finally ditched daily charging.",5,Positive
+P007,Garmin Venu 3 Smartwatch,"Great battery and reliable step tracking for daily runs and cycling.",4,Positive
+P007,Garmin Venu 3 Smartwatch,"Fitness tracking is solid, though smart reply features feel basic.",3,Neutral
+P007,Garmin Venu 3 Smartwatch,"Decent smartwatch, companion mobile app interface looks slightly dated.",3,Neutral
+P007,Garmin Venu 3 Smartwatch,"Good sports watch overall, wish it had built-in offline maps.",3,Neutral
+P007,Garmin Venu 3 Smartwatch,"Works fine for running, strap feels somewhat plain for formal occasions.",3,Neutral
+P007,Garmin Venu 3 Smartwatch,"Sleep tracking completely misreads awake time as deep sleep. Disappointing.",2,Negative
+P007,Garmin Venu 3 Smartwatch,"Heart rate sensor stopped working after swimming once. Poor quality control.",1,Negative
+P007,Garmin Venu 3 Smartwatch,"Expensive for a plastic bezel watch and notifications lag constantly.",2,Negative
+P007,Garmin Venu 3 Smartwatch,"Screen scratched in the first week and charging cable falls out easily.",1,Negative
+P008,Amazon Echo Show 8,"Clear HD display, crisp sound for kitchen music, and effortless smart home control!",5,Positive
+P008,Amazon Echo Show 8,"Great digital photo frame and video calling camera follows you smoothly.",5,Positive
+P008,Amazon Echo Show 8,"Easy setup with Matter devices and helpful morning weather and calendar routines.",4,Positive
+P008,Amazon Echo Show 8,"Love using timers and recipes hands-free while cooking dinner.",5,Positive
+P008,Amazon Echo Show 8,"Good speakers and bright screen for bedside clock and smart lights.",4,Positive
+P008,Amazon Echo Show 8,"Helpful smart display, though home screen shows too many sponsored suggestions.",3,Neutral
+P008,Amazon Echo Show 8,"Decent sound quality for a bedroom, camera angle is okay.",3,Neutral
+P008,Amazon Echo Show 8,"Works well for timers and music, voice recognition is average from across the room.",3,Neutral
+P008,Amazon Echo Show 8,"Touchscreen responds fine, nothing special compared to using a tablet.",3,Neutral
+P008,Amazon Echo Show 8,"Constantly misunderstands basic commands and freezes when opening widgets.",2,Negative
+P008,Amazon Echo Show 8,"Annoying ads on the home screen and sluggish touchscreen response. Waste of money.",1,Negative
+P008,Amazon Echo Show 8,"Speaker buzzes loudly and Wi-Fi drops every single day. Returning immediately.",1,Negative
+P008,Amazon Echo Show 8,"Microphone fails to hear me unless I shout right next to the device.",2,Negative
+P009,Logitech MX Master 3S Mouse,"Ergonomic perfection, whisper quiet clicks, and the MagSpeed scroll wheel is addictive!",5,Positive
+P009,Logitech MX Master 3S Mouse,"Tracks smoothly even on glass desks and battery lasts for months on a single charge.",5,Positive
+P009,Logitech MX Master 3S Mouse,"Easy switching across three computers saves me so much time every day.",5,Positive
+P009,Logitech MX Master 3S Mouse,"Comfortable wrist posture and customizable thumb buttons work great.",4,Positive
+P009,Logitech MX Master 3S Mouse,"Feels okay in hand, though quite heavy for fast gaming or travel.",3,Neutral
+P009,Logitech MX Master 3S Mouse,"Good productivity mouse, polling rate is average on high-refresh monitors.",3,Neutral
+P009,Logitech MX Master 3S Mouse,"Rubber coating started peeling after six months and scroll wheel rattled.",2,Negative
+P009,Logitech MX Master 3S Mouse,"Left click started double-clicking and Bluetooth lags badly. Terrible durability.",1,Negative
+P010,Keychron K2 Mechanical Keyboard,"Tactile switches feel amazing to type on and wireless Bluetooth pairing is rock solid!",5,Positive
+P010,Keychron K2 Mechanical Keyboard,"Sturdy aluminum frame, bright backlight, and works seamlessly with Mac and Windows.",5,Positive
+P010,Keychron K2 Mechanical Keyboard,"Great typing experience for coding and writing, very satisfying key travel.",5,Positive
+P010,Keychron K2 Mechanical Keyboard,"Compact layout saves desk space and hot-swappable switches are a huge plus.",4,Positive
+P010,Keychron K2 Mechanical Keyboard,"Decent keyboard, though quite tall so you definitely need a wrist rest.",3,Neutral
+P010,Keychron K2 Mechanical Keyboard,"Keys feel good, battery indicator LED is a bit dim and average keycap texture.",3,Neutral
+P010,Keychron K2 Mechanical Keyboard,"Several keys stopped registering after a month and support never replied.",1,Negative
+P010,Keychron K2 Mechanical Keyboard,"Loud pingy stabilizers and sluggish wake time over Bluetooth. Not impressed.",2,Negative
+P011,Samsung 27-inch 4K Monitor,"Razor sharp 4K resolution, accurate colors, and single USB-C cable charges my laptop!",5,Positive
+P011,Samsung 27-inch 4K Monitor,"Zero eye strain during long workdays and clean minimal stand design.",5,Positive
+P011,Samsung 27-inch 4K Monitor,"Bright crisp panel, huge upgrade for spreadsheets and video editing.",4,Positive
+P011,Samsung 27-inch 4K Monitor,"Picture quality is good, built-in speakers are weak and stand lacks swivel.",3,Neutral
+P011,Samsung 27-inch 4K Monitor,"Acceptable office monitor, HDR performance is pretty average in dark rooms.",3,Neutral
+P011,Samsung 27-inch 4K Monitor,"Severe backlight bleed in the corners and flickers on wake. Returning it.",1,Negative
+P011,Samsung 27-inch 4K Monitor,"Cheap wobbly plastic stand and USB hub keeps disconnecting my mouse.",2,Negative
+P012,Anker 65W GaN Fast Charger,"Tiny size, charges my laptop and phone simultaneously without overheating!",5,Positive
+P012,Anker 65W GaN Fast Charger,"Essential travel charger, replaced three bulky adapters in my backpack.",5,Positive
+P012,Anker 65W GaN Fast Charger,"Fast reliable charging and foldable prongs fit tightly into wall outlets.",4,Positive
+P012,Anker 65W GaN Fast Charger,"Works as advertised, gets slightly warm when charging two laptops together.",3,Neutral
+P012,Anker 65W GaN Fast Charger,"Decent charger, wish a braided USB-C cable was included in the box.",3,Neutral
+P012,Anker 65W GaN Fast Charger,"Stopped working completely after two weeks and made a buzzing sound.",1,Negative
+P012,Anker 65W GaN Fast Charger,"Drops power every few minutes and charges painfully slowly. Do not buy.",1,Negative
+P013,Bose QuietComfort Earbuds,"Unbelievable noise cancellation in a pocketable case, fits snugly during workouts!",5,Positive
+P013,Bose QuietComfort Earbuds,"Warm balanced sound and super easy pairing right out of the charging case.",5,Positive
+P013,Bose QuietComfort Earbuds,"Blocks office chatter completely and battery gets me through the whole week.",4,Positive
+P013,Bose QuietComfort Earbuds,"Sound is good, charging case feels larger than competitors in jeans pockets.",3,Neutral
+P013,Bose QuietComfort Earbuds,"Comfortable fit, call clarity indoors is decent though average outdoors.",3,Neutral
+P013,Bose QuietComfort Earbuds,"Left earbud disconnects randomly and static hiss never goes away.",1,Negative
+P013,Bose QuietComfort Earbuds,"Awful app crashes constantly and charging pins fail to connect reliably.",2,Negative
+P014,Kindle Paperwhite E-Reader,"Glare-free screen reads like real paper even at the pool, battery lasts weeks!",5,Positive
+P014,Kindle Paperwhite E-Reader,"Adjustable warm light is gentle on the eyes for late night reading. Love it!",5,Positive
+P014,Kindle Paperwhite E-Reader,"Lightweight waterproof design and snappy page turns make reading joyful again.",5,Positive
+P014,Kindle Paperwhite E-Reader,"Good e-reader, page refresh flickers occasionally and plastic back smudges.",3,Neutral
+P014,Kindle Paperwhite E-Reader,"Works nicely for novels, PDF viewing is still clunky and slow.",3,Neutral
+P014,Kindle Paperwhite E-Reader,"Screen froze permanently after a firmware update and warranty replacement was slow.",1,Negative
+P014,Kindle Paperwhite E-Reader,"Charging port broke within three months and lockscreen ads are annoying.",2,Negative
+P015,Fitbit Charge 6 Tracker,"Slim comfortable band, accurate step count, and handy Google Wallet tap to pay!",5,Positive
+P015,Fitbit Charge 6 Tracker,"Motivating daily readiness insights and great battery life for a fitness band.",4,Positive
+P015,Fitbit Charge 6 Tracker,"Easy to read metrics and tracks heart rate zones reliably at the gym.",4,Positive
+P015,Fitbit Charge 6 Tracker,"Decent basic tracker, tiny screen is cramped for reading long text messages.",3,Neutral
+P015,Fitbit Charge 6 Tracker,"Tracks steps well, paywalling extra insights behind a subscription is frustrating.",3,Neutral
+P015,Fitbit Charge 6 Tracker,"GPS disconnects mid-run and clasp popped open causing me to drop it.",2,Negative
+P015,Fitbit Charge 6 Tracker,"Dead screen after one month and customer support refused a refund. Awful.",1,Negative

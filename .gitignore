@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.env
+uploads/*
+!uploads/.gitkeep
+ml/models/*.pkl
+ml/models/*.joblib
+!ml/models/.gitkeep
+*.log
+.DS_Store
+Thumbs.db

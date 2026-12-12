@@ -1,0 +1,12 @@
+{
+  "modelVersion": "rf-tfidf-fake-review-v1.0",
+  "algorithm": "RandomForestClassifier + TF-IDF + Behavioral Features",
+  "datasetRows": 65,
+  "trainSamples": 52,
+  "testSamples": 13,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1Score": 1.0,
+  "trainedAt": "2026-12-09T10:16:57.928484+00:00"
+}
