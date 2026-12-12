@@ -4,13 +4,16 @@ import logging
 import os
 from datetime import timedelta
 from dotenv import load_dotenv
-from flask import Flask, send_from_directory
+from flask import Flask, jsonify, send_from_directory
 from flask_cors import CORS
 
 load_dotenv()
 
-from config.database import init_db  # noqa: E402
+from config.database import get_collection, init_db  # noqa: E402
 from middleware import configure_jwt, register_error_handlers  # noqa: E402
+from ml.fake_review_detector import load_fake_review_artifacts  # noqa: E402
+from ml.preprocess import ensure_nltk_resources  # noqa: E402
+from ml.svm_classifier import load_svm_artifacts  # noqa: E402
 from routes import register_blueprints  # noqa: E402
 
 
@@ -28,16 +31,21 @@ def create_app():
     app = Flask(__name__)
     app.json.sort_keys = False
 
-    # CORS configuration
+    # CORS configuration (supports comma-separated origins or '*' fallback on Render)
+    default_cors = "*" if os.getenv("RENDER") else "http://localhost:5173"
     cors_origins = [
-        origin.strip()
-        for origin in os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",")
+        origin.strip().rstrip("/")
+        for origin in os.getenv("CORS_ORIGINS", default_cors).split(",")
         if origin.strip()
     ]
+    allow_all = "*" in cors_origins
     CORS(
         app,
-        resources={r"/api/*": {"origins": cors_origins}, r"/uploads/*": {"origins": cors_origins}},
-        supports_credentials=True,
+        resources={
+            r"/api/*": {"origins": "*" if allow_all else cors_origins},
+            r"/uploads/*": {"origins": "*" if allow_all else cors_origins},
+        },
+        supports_credentials=not allow_all,
     )
 
     # JWT configuration
@@ -61,6 +69,14 @@ def create_app():
     register_error_handlers(app)
     register_blueprints(app)
 
+    # Ensure trained ML artifacts & NLTK resources exist on fresh cloud deployments (e.g. Render)
+    try:
+        ensure_nltk_resources(download_if_missing=True)
+        load_svm_artifacts()
+        load_fake_review_artifacts()
+    except Exception as exc:
+        app.logger.warning("Startup ML warmup warning: %s", exc)
+
     # Initialize MongoDB connection and indexes safely
     db_ok, db_message = init_db()
     app.config["DB_CONNECTED"] = db_ok
@@ -69,6 +85,30 @@ def create_app():
         app.logger.warning("Startup MongoDB check: %s", db_message)
     else:
         app.logger.info("Startup MongoDB check: %s", db_message)
+        if os.getenv("AUTO_SEED_IF_EMPTY", "true").lower() == "true":
+            try:
+                if (
+                    get_collection("users").count_documents({}) == 0
+                    and get_collection("products").count_documents({}) == 0
+                ):
+                    from config.seed import seed_database  # noqa: E402
+
+                    app.logger.info("Empty MongoDB detected — seeding initial catalog and accounts...")
+                    seed_database()
+            except Exception as exc:
+                app.logger.warning("Auto-seed skipped/failed: %s", exc)
+
+    @app.route("/", methods=["GET"])
+    def root_index():
+        """Root endpoint confirming Render/Flask service status."""
+        return jsonify(
+            {
+                "success": True,
+                "service": "AI-Based Smart Shopping Assistant Flask Backend",
+                "health": "/api/health",
+                "status": "/api/status",
+            }
+        )
 
     @app.route("/uploads/<path:filename>", methods=["GET"])
     def serve_uploaded_file(filename):

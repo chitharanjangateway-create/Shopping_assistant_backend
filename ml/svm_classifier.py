@@ -18,10 +18,14 @@ _metrics_cache = None
 
 
 def load_svm_artifacts(force_reload=False):
-    """Load the trained Joblib SVM model and TF-IDF vectorizer into memory."""
+    """Load the trained Joblib SVM model and TF-IDF vectorizer into memory, training if missing."""
     global _svm_model, _vectorizer
 
     if force_reload or _svm_model is None or _vectorizer is None:
+        if not os.path.exists(SVM_MODEL_PATH) or not os.path.exists(VECTORIZER_PATH):
+            from ml.train_model import train_and_evaluate
+
+            train_and_evaluate()
         if not os.path.exists(SVM_MODEL_PATH) or not os.path.exists(VECTORIZER_PATH):
             raise FileNotFoundError(
                 "Trained SVM artifacts not found. Run 'python ml/train_model.py' first."
@@ -37,6 +41,10 @@ def get_model_evaluation(force_reload=False):
     global _metrics_cache
 
     if force_reload or _metrics_cache is None:
+        if not os.path.exists(METRICS_PATH):
+            from ml.train_model import train_and_evaluate
+
+            train_and_evaluate()
         if not os.path.exists(METRICS_PATH):
             raise FileNotFoundError(
                 "Model evaluation metrics not found. Run 'python ml/train_model.py' first."

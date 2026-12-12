@@ -49,7 +49,7 @@ def _compute_metrics(y_true, y_pred):
 
 def train_and_evaluate(dataset_path=DEFAULT_DATASET_PATH, test_size=0.2, random_state=42):
     """Train SVM + Naïve Bayes on training split and benchmark against VADER on held-out test split."""
-    ensure_nltk_resources(download_if_missing=False)
+    ensure_nltk_resources(download_if_missing=True)
 
     if not os.path.exists(dataset_path):
         raise FileNotFoundError(f"Training dataset not found at: {dataset_path}")
