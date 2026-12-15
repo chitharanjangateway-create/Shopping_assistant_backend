@@ -7,9 +7,10 @@ from dotenv import load_dotenv
 from flask import Flask, jsonify, send_from_directory
 from flask_cors import CORS
 
-load_dotenv()
 
-from config.database import get_collection, init_db  # noqa: E402
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
+
+from config.database import describe_mongodb_target, get_collection, init_db  # noqa: E402
 from middleware import configure_jwt, register_error_handlers  # noqa: E402
 from ml.fake_review_detector import load_fake_review_artifacts  # noqa: E402
 from ml.preprocess import ensure_nltk_resources  # noqa: E402
@@ -85,6 +86,7 @@ def create_app():
         app.logger.warning("Startup ML warmup warning: %s", exc)
 
     # Initialize MongoDB connection and indexes safely
+    app.logger.info("MongoDB target config: %s", describe_mongodb_target())
     db_ok, db_message = init_db()
     app.config["DB_CONNECTED"] = db_ok
     app.config["DB_STATUS_MESSAGE"] = db_message

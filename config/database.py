@@ -10,7 +10,21 @@ _db = None
 
 def get_mongodb_uri():
     """Return the configured MongoDB connection URI from environment variables."""
-    return os.getenv("MONGODB_URI", "mongodb://127.0.0.1:27017/smart_shopping_assistant")
+    for env_key in ("MONGODB_URI", "MONGO_URI", "DATABASE_URL"):
+        val = (os.getenv(env_key) or "").strip()
+        if val:
+            return val
+    return "mongodb://127.0.0.1:27017/smart_shopping_assistant"
+
+
+def describe_mongodb_target():
+    """Return a masked host/source description for startup diagnostics without leaking credentials."""
+    for env_key in ("MONGODB_URI", "MONGO_URI", "DATABASE_URL"):
+        val = (os.getenv(env_key) or "").strip()
+        if val:
+            host_part = val.split("@")[-1].split("/")[0].split("?")[0]
+            return f"{env_key} -> {host_part}"
+    return "default fallback -> 127.0.0.1:27017 (MONGODB_URI not set)"
 
 
 def get_database_name():
@@ -25,9 +39,9 @@ def get_client():
         uri = get_mongodb_uri()
         _client = MongoClient(
             uri,
-            serverSelectionTimeoutMS=5000,
-            connectTimeoutMS=5000,
-            socketTimeoutMS=10000,
+            serverSelectionTimeoutMS=15000,
+            connectTimeoutMS=10000,
+            socketTimeoutMS=20000,
             retryWrites=True,
         )
     return _client
